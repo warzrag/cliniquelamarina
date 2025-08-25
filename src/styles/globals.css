@@ -1,0 +1,363 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Montserrat from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+/* ARP Font Faces */
+@font-face {
+  font-family: 'ARP Display 240';
+  src: url('/font/ARPDisplay-240.eot');
+  src:
+    local('ARP Display 240'),
+    local('ARPDisplay-240'),
+    url('/font/ARPDisplay-240.eot?#iefix') format('embedded-opentype'),
+    url('/font/ARPDisplay-240.woff2') format('woff2'),
+    url('/font/ARPDisplay-240.woff') format('woff'),
+    url('/font/ARPDisplay-240.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ARP 40';
+  src: url('/font/ARP-40.eot');
+  src:
+    local('ARP 40'),
+    local('ARP-40'),
+    url('/font/ARP-40.eot?#iefix') format('embedded-opentype'),
+    url('/font/ARP-40.woff2') format('woff2'),
+    url('/font/ARP-40.woff') format('woff'),
+    url('/font/ARP-40.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ARP 150';
+  src: url('/font/ARP-150.eot');
+  src:
+    local('ARP 150'),
+    local('ARP-150'),
+    url('/font/ARP-150.eot?#iefix') format('embedded-opentype'),
+    url('/font/ARP-150.woff2') format('woff2'),
+    url('/font/ARP-150.woff') format('woff'),
+    url('/font/ARP-150.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ARP 80';
+  src: url('/font/ARP-80.eot');
+  src:
+    local('ARP 80'),
+    local('ARP-80'),
+    url('/font/ARP-80.eot?#iefix') format('embedded-opentype'),
+    url('/font/ARP-80.woff2') format('woff2'),
+    url('/font/ARP-80.woff') format('woff'),
+    url('/font/ARP-80.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ARP Display 80';
+  src: url('/font/ARPDisplay-80.eot');
+  src:
+    local('ARP Display 80'),
+    local('ARPDisplay-80'),
+    url('/font/ARPDisplay-80.eot?#iefix') format('embedded-opentype'),
+    url('/font/ARPDisplay-80.woff2') format('woff2'),
+    url('/font/ARPDisplay-80.woff') format('woff'),
+    url('/font/ARPDisplay-80.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ARP Display 150';
+  src: url('/font/ARPDisplay-150.eot');
+  src:
+    local('ARP Display 150'),
+    local('ARPDisplay-150'),
+    url('/font/ARPDisplay-150.eot?#iefix') format('embedded-opentype'),
+    url('/font/ARPDisplay-150.woff2') format('woff2'),
+    url('/font/ARPDisplay-150.woff') format('woff'),
+    url('/font/ARPDisplay-150.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Base Styles - Appart Beauté inspired */
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply text-gray-900 antialiased bg-white;
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+    font-family: 'ARP Display 240', 'ARP Display 150', sans-serif;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl font-semibold;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl font-semibold;
+  }
+  
+  p {
+    @apply leading-relaxed;
+  }
+  
+  a {
+    @apply transition-colors duration-300;
+  }
+}
+
+/* ARP Font classes - Simple and readable with extended height */
+.font-arp-20 {
+  font-family: 'ARP 20', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-40 {
+  font-family: 'ARP 40', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-80 {
+  font-family: 'ARP 80', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-150 {
+  font-family: 'ARP 150', sans-serif;
+  font-weight: 600;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-240 {
+  font-family: 'ARP 240', sans-serif;
+  font-weight: 700;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+
+.font-arp-display-20 {
+  font-family: 'ARP Display 20', sans-serif;
+  font-weight: 200;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-display-40 {
+  font-family: 'ARP Display 40', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-display-80 {
+  font-family: 'ARP Display 80', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-display-150 {
+  font-family: 'ARP Display 150', sans-serif;
+  font-weight: 600;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+.font-arp-display-240 {
+  font-family: 'ARP Display 240', sans-serif;
+  font-weight: 700;
+  line-height: 1.7;
+  transform: scaleY(1.1);
+  transform-origin: center;
+}
+
+/* Component Styles */
+@layer components {
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+  
+  .btn {
+    @apply inline-flex items-center justify-center px-8 py-3 text-sm font-medium uppercase tracking-wider border transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .btn-primary {
+    @apply btn bg-black text-white border-black hover:bg-transparent hover:text-black;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-transparent text-black border-black hover:bg-black hover:text-white;
+  }
+  
+  .btn-accent {
+    @apply btn bg-accent text-white border-accent hover:bg-opacity-90;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-subtle hover:shadow-medium transition-shadow duration-300;
+  }
+  
+  .section {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-black to-accent bg-clip-text text-transparent;
+  }
+}
+
+/* Component Styles */
+@layer components {
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+  
+  .btn {
+    @apply inline-flex items-center justify-center px-8 py-3 border text-sm font-medium uppercase tracking-wider rounded-none transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .btn-primary {
+    @apply btn bg-primary text-white border-primary hover:bg-transparent hover:text-primary focus:ring-gray-500;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-transparent text-primary border-primary hover:bg-primary hover:text-white focus:ring-gray-500;
+  }
+  
+  .btn-accent {
+    @apply btn bg-accent text-white border-accent hover:bg-opacity-90 focus:ring-accent;
+  }
+  
+  .card {
+    @apply bg-white rounded-none shadow-subtle hover:shadow-medium transition-shadow duration-300;
+  }
+  
+  .section {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
+
+/* Utility Styles */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/90;
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Utility Styles */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/90;
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes slideUp {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+/* Header blur effect */
+  .backdrop-blur-sm {
+    backdrop-filter: blur(8px);
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Ensure proper spacing for sections */
+section {
+  scroll-margin-top: 80px;
+}

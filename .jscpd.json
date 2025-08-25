@@ -1,0 +1,23 @@
+{
+  "threshold": 0,
+  "reporters": ["html", "console", "json"],
+  "ignore": [
+    "**/*.min.js",
+    "**/*.min.css",
+    "**/node_modules/**",
+    "**/.next/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/coverage/**",
+    "**/public/font/**"
+  ],
+  "format": ["javascript", "typescript", "jsx", "tsx", "css", "scss"],
+  "absolute": true,
+  "gitignore": true,
+  "minLines": 5,
+  "minTokens": 50,
+  "output": "./code-quality-reports",
+  "silent": false,
+  "blame": false,
+  "verbose": true
+}
